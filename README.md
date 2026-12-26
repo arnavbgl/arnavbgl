@@ -43,11 +43,11 @@ Live NSE, BSE & US stock tracker — bulk/block deals, FII/DII, suddenly-up, int
 
 ### GitHub Stats
 
-<p align="center"><img src="https://github-readme-stats-sigma-five.vercel.app/api?username=arnavbgl&show_icons=true&theme=tokyonight&hide_border=true" height="165" /> <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=arnavbgl&layout=compact&theme=tokyonight&hide_border=true" height="165" /></p>
+<p align="center"><img src="https://github-stats-extended.vercel.app/api?username=arnavbgl&show_icons=true&theme=tokyonight&hide_border=true" height="165" /> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arnavbgl&layout=compact&theme=tokyonight&hide_border=true" height="165" /></p>
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=arnavbgl&theme=tokyonight&hide_border=true" /></p>
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=arnavbgl&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" /></p>
+<p align="center"><img src="https://github-trophies.vercel.app/?username=arnavbgl&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" /></p>
 
 ### Connect With Me
 
