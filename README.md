@@ -2,14 +2,14 @@
 
 <h3 align="center">Fullstack Java Developer @ Infosys · Bengaluru, India</h3>
 
-<p align="center"><a href="https://www.linkedin.com/in/arnav-baghel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://leetcode.com/arnavbgl"><img src="https://img.shields.io/badge/LeetCode-239%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> <a href="mailto:arnavbaghel7299@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=arnavbgl&label=Profile%20views&color=0e75b6&style=for-the-badge" /></p>
+<p align="center"><a href="https://www.linkedin.com/in/arnav-baghel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://leetcode.com/arnavbgl"><img src="https://img.shields.io/badge/LeetCode-250%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> <a href="mailto:arnavbaghel7299@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=arnavbgl&label=Profile%20views&color=0e75b6&style=for-the-badge" /></p>
 
 ### About Me
 
 - Fullstack Java Developer at **Infosys**, building web applications with **Angular + Spring Boot**
 - I build production-style projects end to end — frontend, backend microservices, database and deployment
 - Working with **Spring AI / LLM features** and agentic AI workflows
-- Solved **239+ problems on LeetCode** (101 Easy · 103 Medium · 35 Hard) — DSA in Java, daily practice
+- Solved **250+ problems on LeetCode** (107 Easy · 106 Medium · 37 Hard) — DSA in Java, daily practice
 - BTech CSE (Data Science), ABES Engineering College — May 2026
 - Based in **Bengaluru**, from Greater Noida
 
@@ -35,7 +35,7 @@ Professional banking application with **10 Spring Boot microservices + Angular**
 
 #### [Trainzy](https://github.com/arnavbgl/trainzy-project)
 
-Train booking web application built with MERN stack — search trains, seat availability, book tickets, authentication.
+Trainer booking platform built with MERN stack — discover trainers, book sessions, authentication, real-time chat.
 
 #### [The Upcoming Bull](https://the-upcoming-bull.vercel.app)
 
